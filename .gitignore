@@ -1,0 +1,48 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache/build artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Environment files contain credentials and deployment secrets.
+.env
+.env.*
+!.env.example
+
+# Runtime logs may contain tokens, request data, stack traces, or user info.
+logs/
+*.log
+
+# Local database dumps/files should not be committed.
+*.db
+*.sqlite
+*.sqlite3
+
+# Private keys, certificates, and service-account credentials.
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.csr
+*secret*
+*secrets*
+service-account*.json
+credentials*.json
+
+# OS/editor metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
